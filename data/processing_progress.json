@@ -77,8 +77,9 @@
     "processed": 0
   },
   "1989": {
-    "total": 8,
-    "processed": 3
+    "total": 6,
+    "processed": 3,
+    "gave_up": 2
   },
   "1990": {
     "total": 0,
@@ -94,7 +95,7 @@
   },
   "1993": {
     "total": 37,
-    "processed": 0
+    "processed": 5
   },
   "1994": {
     "total": 57,
